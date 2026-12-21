@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I ate your marriage certificate. You're divorced now. "
-    "Half the house, please."
+    "I ate Grandpa's death certificate. He's legally alive. "
+    "He still owes me a walk."
 )
 
 
