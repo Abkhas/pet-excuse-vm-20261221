@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I knocked Grandma's urn over because she wanted to be scattered, "
-    "and the carpet was closer than the ocean."
+    "I ate your birth certificate. Legally, you don't exist. "
+    "I live alone now."
 )
 
 
