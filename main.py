@@ -2,7 +2,7 @@ import os
 
 LINE = (
     "I ate your marriage certificate. You're divorced now. "
-    "I want half the house."
+    "Half the house, please."
 )
 
 
